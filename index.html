@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>إلى ملك ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- شاشة التحميل -->
+
+<div id="loading">
+
+<div class="loader"></div>
+
+<h2>جاري فتح رسالة خاصة إلى ملك ❤️</h2>
+
+</div>
+
+<!-- شاشة كلمة المرور -->
+
+<div id="login">
+
+<div class="glass">
+
+<h1>💖 رسالة خاصة 💖</h1>
+
+<p>هذه الرسالة صنعت بحب من أجلك يا ملك</p>
+
+<input type="password" id="password" placeholder="أدخل كلمة المرور">
+
+<button onclick="checkPassword()">
+
+دخول ❤️
+
+</button>
+
+<p id="error"></p>
+
+</div>
+
+</div>
+
+<!-- الصفحة الرئيسية -->
+
+<div id="main">
+
+<div class="overlay">
+
+<img src="photo.jpg" class="photo">
+
+<h1>إلى ملك ❤️</h1>
+
+<div id="typing"></div>
+
+<div class="gift" onclick="openGift()">
+
+🎁
+
+</div>
+
+<div id="hiddenMessage">
+
+<p>
+
+إذا وصلتي إلى هنا...
+
+فاعلمي أن كل كلمة كتبتها خرجت من قلبي.
+
+أنا آسف...
+
+وأتمنى أن تسامحيني.
+
+لأنك أجمل شيء حدث في حياتي.
+
+❤️🌹
+
+</p>
+
+</div>
+
+<h2>
+
+تاريخ الزعل
+
+</h2>
+
+<h3>
+
+20 / 7 / 2026
+
+</h3>
+
+<div id="timer"></div>
+
+<button class="loveBtn" onclick="love()">
+
+سامحيني يا ملك ❤️
+
+</button>
+
+<audio id="music" controls loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
